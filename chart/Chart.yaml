@@ -1,0 +1,7 @@
+# Helm chart for echo services with ingress
+apiVersion: v2
+name: echoes
+description: Echo services with ingress controller
+type: application
+version: 0.1.0
+appVersion: 1.0
