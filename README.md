@@ -67,9 +67,3 @@ Additional consideration to fine-tune your solution. It's not a must to implemen
 - Declarative over Imperative.  
 - Use the best tool for the job, research and consider the right tools and be able to explain choices made.  
 - **Stretch goal:** deploy a monitoring solution (prometheus?) for the workload, capture resource utilisation to augment the load testing report.  
-
----
-
-## Time Estimates
-
-This assignment should take about 3 to 5 hours of your time depending on your level of experience. Please monitor and report the time taken in your readme. We will review your submission within 5 business days.
